@@ -283,3 +283,8 @@ GitHub: https://github.com/Mangesh0309
 # ⭐ If You Found This Project Useful
 
 Consider giving the repository a **star ⭐ on GitHub**.
+
+Future Improvements:
+- Integration with LangChain framework
+- Support for larger LLM models
+- Improved document indexing
